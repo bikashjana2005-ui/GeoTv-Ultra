@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0A0A0C"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="url(#bgGlow)"/>
+  <circle cx="256" cy="256" r="154" fill="#D90026"/>
+  <circle cx="256" cy="256" r="154" fill="url(#glassSheen)"/>
+  <path d="M214 184L334 256L214 328V184Z" fill="#FFFFFF"/>
+  <defs>
+    <radialGradient id="bgGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 160) rotate(90) scale(340)">
+      <stop stop-color="#271016"/>
+      <stop offset="1" stop-color="#0A0A0C"/>
+    </radialGradient>
+    <linearGradient id="glassSheen" x1="120" y1="102" x2="360" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="0.48" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+</svg>

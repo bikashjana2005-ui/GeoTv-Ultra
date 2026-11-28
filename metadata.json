@@ -1,0 +1,6 @@
+{
+  "name": "GeoTv Ultra",
+  "description": "Responsive Live TV & OTT streaming application with forced 144p zero-data ultra-smooth playback, interactive 7-day catch-up EPG, iOS liquid glass UI, low-end device optimization, and offline caching.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
